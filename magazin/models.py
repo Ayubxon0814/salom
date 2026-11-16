@@ -13,7 +13,6 @@ class Oluvchi(TimeStampedModel):
     email = models.EmailField()
     def __str__(self):
         return self.ism
-
 class Sotuvchi(TimeStampedModel):
     ism = models.CharField(max_length=50)
     familya = models.CharField(max_length=50)
