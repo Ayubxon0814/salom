@@ -15,7 +15,7 @@ class OluvchiAdmin(ImportExportModelAdmin):
     actions = (new_ism, new_ism2)
 
 @admin.register(Sotuvchi)
-class SotuvchiAdmin(admin.ModelAdmin):
+class SotuvchiAdmin(ImportExportModelAdmin):
     list_display = ('ism', 'familya', 'email', 'yosh')
 
 @admin.register(Mahsulot)
