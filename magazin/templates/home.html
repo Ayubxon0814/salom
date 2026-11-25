@@ -1,13 +1,27 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Home</title>
-</head>
-<body>
-<h1>
-    Barcha malumotlar shu yerda!!!
-</h1>
-
-</body>
-</html>
+{% extends 'base.html' %}
+{% block title %}
+    home
+{% endblock %}
+{% block content %}
+    Mening magazinim bo'limlari:
+    <br>
+    <form action="{% url 'mahsulotlar' %}">
+        <button>
+            mahsulotlar
+        </button>
+    </form>
+<br>
+<br>
+    <form action="{% url 'sotuvchilar' %}">
+        <button>
+            sotuvchilar
+        </button>
+    </form>
+<hr>
+    <form action="{% url 'oluvchilar' %}">
+        <button>
+            oluvchilar
+        </button>
+    </form>
+    <br>
+{% endblock %}

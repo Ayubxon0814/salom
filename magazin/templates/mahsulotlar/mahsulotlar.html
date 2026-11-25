@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    Mahsulotlar
+{% endblock %}
+
+{% block content %}
+
+<h1>Barcha mahsulotlar shu yerda</h1>
+
+<ol>
+    {% for i in mahsulotlar %}
+        <li>
+            {{ i.nom }}
+            {{ i.narh }}
+        </li>
+    {% endfor %}
+</ol>
+
+{% endblock %}
