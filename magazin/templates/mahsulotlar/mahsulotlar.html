@@ -5,16 +5,14 @@
 {% endblock %}
 
 {% block content %}
-
-<h1>Barcha mahsulotlar shu yerda</h1>
-
-<ol>
-    {% for i in mahsulotlar %}
-        <li>
-            {{ i.nom }}
-            {{ i.narh }}
-        </li>
-    {% endfor %}
-</ol>
-
+    <h1>Barcha mahsulotlar shu yerda</h1>
+    <ol>
+        {% for i in mahsulotlar %}
+            <li>
+                <a href="{% url 'detail_mahsulot' i.pk %}">
+                    {{ i.nom }} - {{ i.narh }}
+                </a>
+            </li>
+        {% endfor %}
+    </ol>
 {% endblock %}
